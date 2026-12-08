@@ -1,0 +1,23 @@
+{
+  "name": "vertov",
+  "displayName": "Vertov",
+  "version": "1.0.0",
+  "description": "Read Vertov screen recordings as transcripts and briefs, search your video library, and turn video files into share links.",
+  "author": {
+    "name": "KMF Ventures",
+    "email": "hello@vertov.app",
+    "url": "https://vertov.app"
+  },
+  "homepage": "https://vertov.app/docs/mcp",
+  "repository": "https://github.com/ankurmans/vertov-cursor-plugin",
+  "license": "MIT",
+  "keywords": [
+    "screen recording",
+    "video",
+    "transcripts",
+    "async video"
+  ],
+  "logo": "assets/icon.png",
+  "skills": "skills",
+  "mcpServers": "mcp.json"
+}
